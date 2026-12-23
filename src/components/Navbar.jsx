@@ -13,6 +13,7 @@ export default function Navbar({ onOpenMenu, onSelectProduct, onNavigateToCollec
   const { user } = useAuth();
   const currencyMenuRef = useRef(null);
 
+  // SK Technology Version - 1.0.1
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
