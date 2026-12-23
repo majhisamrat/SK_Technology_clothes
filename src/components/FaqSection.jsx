@@ -25,8 +25,8 @@ export default function FaqSection() {
       a: 'Yes. All our full-nap skins are treated during the proprietary Florentine tanning process with an invisible, non-toxic fluorocarbon-free water-repellent eco shield. Light showers and mist will bead off harmlessly. If caught in heavy rain, allow the jacket to dry naturally on its cedar hanger at room temperature away from direct radiators, then gently brush the nap in one direction using the included brass suede brush.'
     },
     {
-      q: 'What does the Lifetime Atelier Guarantee cover?',
-      a: 'Every Suedo garment is cataloged in the Florence Archive with a unique serial number. Our lifetime guarantee covers complimentary repair of shank buttons, snap fastenings, zipper slider maintenance, and welt seam reinforcement. Simply reach out to concierge@suedo.example for insured courier transit to our workshop.'
+      q: 'What does the Lifetime Guarantee cover?',
+      a: 'Every SK Technology custom jacket comes with a lifetime warranty on hardware and stitching. Our guarantee covers complimentary repair of buttons, snaps, zippers, and seam reinforcement. Simply contact us at sktechnologiesco@gmail.com or call +91 9163112121 to arrange courier service for repairs.'
     }
   ];
 
@@ -78,11 +78,11 @@ export default function FaqSection() {
 
         <div className="faq-contact-card">
           <div className="faq-contact-text">
-            <h4>Have an individual question or require tailored styling advice?</h4>
-            <p>Our Florence atelier concierge is available 7 days a week via live email, WhatsApp, or private phone consultation.</p>
+            <h4>Have a question or need styling advice?</h4>
+            <p>Our SK Technology team is available to help via email or phone with custom jacket inquiries, sizing assistance, and styling recommendations.</p>
           </div>
-          <a href="mailto:concierge@suedo.example" className="pill-button faq-concierge-btn">
-            Contact Client Concierge →
+          <a href="mailto:sktechnologiesco@gmail.com" className="pill-button faq-concierge-btn">
+            Contact SK Technology →
           </a>
         </div>
       </div>

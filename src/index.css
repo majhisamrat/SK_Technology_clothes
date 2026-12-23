@@ -958,7 +958,7 @@
   max-width: 1440px;
   height: 100%;
   margin: 0 auto;
-  padding: 0 36px;
+  padding: 0 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -967,7 +967,8 @@
 .nav-left, .nav-right {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 16px;
+  flex: 0 0 auto;
 }
 
 .nav-menu-btn {
@@ -1013,7 +1014,7 @@
 .nav-desktop-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 12px;
 }
 
 .nav-link {
@@ -1075,6 +1076,8 @@
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
+  max-width: 220px;
+  padding: 0 20px;
 }
 
 .nav-brand-logo {
@@ -1086,19 +1089,53 @@
 
 .logo-main {
   font-family: var(--font-sans);
-  font-size: 22px;
+  font-size: 16px;
   font-weight: 800;
-  letter-spacing: 4px;
+  letter-spacing: 1px;
   color: var(--text-main);
+  white-space: nowrap;
 }
 
 .logo-sub {
   font-family: var(--font-sans);
-  font-size: 9px;
+  font-size: 7px;
   font-weight: 700;
-  letter-spacing: 3.5px;
+  letter-spacing: 1px;
   color: rgba(20, 20, 19, 0.45);
-  margin-top: -2px;
+  margin-top: -1px;
+  white-space: nowrap;
+}
+
+/* SK Technology Company Logo */
+.nav-company-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background-color: transparent;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  outline: none;
+  text-decoration: none;
+}
+
+.nav-company-logo:hover {
+  background-color: rgba(20, 20, 19, 0.05);
+  transform: scale(1.05);
+}
+
+.nav-company-logo:focus-visible {
+  box-shadow: 0 0 0 2px rgba(20, 20, 19, 0.2);
+  border-radius: 999px;
+}
+
+.company-logo-img {
+  width: 36px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
 }
 
 .nav-icon-btn {
@@ -3526,6 +3563,30 @@
 }
 
 .footer-salon-item strong {
+  color: #ffffff;
+}
+
+.footer-contact-item {
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 14px;
+}
+
+.footer-contact-item strong {
+  color: #ffffff;
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.footer-contact-item a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-contact-item a:hover {
   color: #ffffff;
 }
 

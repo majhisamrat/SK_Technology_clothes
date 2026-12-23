@@ -1,14 +1,21 @@
 from pydantic_settings import BaseSettings
 from typing import List
+import os
 
 
 class Settings(BaseSettings):
-    DATABASE_URL: str = "mysql+pymysql://root:password@localhost:3306/suedo_db"
+    # Use SQLite for local development, MySQL for production
+    DATABASE_URL: str = os.getenv("DATABASE_URL", "sqlite:///./suedo.db")
     SECRET_KEY: str = "suedo_atelier_super_secret_jwt_key_2026_luxury_craft"
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
     ALLOWED_ORIGINS: str = "http://localhost:5173,http://localhost:3000,https://jacket-store-blue.vercel.app"
     ENVIRONMENT: str = "development"
+
+    # Company Contact Information
+    COMPANY_EMAIL: str = "sktechnologiesco@gmail.com"
+    COMPANY_PHONE: str = "+91 9163112121"
+    COMPANY_ADDRESS: str = "C2/3F, BG Block, ONE Rajarhat, Newtown, West Bengal 700156"
 
     # Razorpay Credentials (for India UPI / RuPay / NetBanking)
     RAZORPAY_KEY_ID: str = ""

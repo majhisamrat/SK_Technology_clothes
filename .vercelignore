@@ -5,3 +5,30 @@
 # Screenshots & Local Scripts
 screenshots
 scripts
+
+# Backend files (not needed for frontend deployment)
+backend/
+DataBase/
+*.py
+
+# Git files
+.git
+.gitignore
+
+# Local development
+.venv
+venv
+__pycache__
+*.sqlite3
+*.db
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+
+# Node
+node_modules
+.env.local
+.env.*.local

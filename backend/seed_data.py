@@ -303,14 +303,14 @@ def seed():
         db.commit()
 
         # 2. Seed Admin User
-        admin_email = "admin@suedo.atelier"
+        admin_email = "sktechnologiesco@gmail.com"
         admin = db.query(User).filter(User.email == admin_email).first()
         if not admin:
             admin = User(
                 email=admin_email,
                 hashed_password=get_password_hash("AdminPassword123!"),
-                full_name="Master Tailor (Admin)",
-                phone="+39 055 210000",
+                full_name="SK Technology Admin",
+                phone="+91 9163112121",
                 preferred_size="L",
                 role="admin"
             )
@@ -319,25 +319,25 @@ def seed():
             admin_profile = UserProfile(
                 user_id=admin.id,
                 fit_preference="Tailored Slim",
-                address_line="Via de' Tornabuoni, 15",
-                city="Florence",
-                state="Tuscany",
-                postal_code="50123",
-                country="Italy"
+                address_line="C2/3F, BG Block, ONE Rajarhat",
+                city="Newtown",
+                state="West Bengal",
+                postal_code="700156",
+                country="India"
             )
             db.add(admin_profile)
             db.commit()
             print(f"  + Created Admin Account: {admin_email} (Pass: AdminPassword123!)")
 
         # 3. Seed Demo Collector User
-        collector_email = "collector@suedo.com"
+        collector_email = "collector@sktechnologies.com"
         collector = db.query(User).filter(User.email == collector_email).first()
         if not collector:
             collector = User(
                 email=collector_email,
                 hashed_password=get_password_hash("CollectorPassword123!"),
-                full_name="Alexander Vance",
-                phone="+1 (555) 782-9901",
+                full_name="Demo Collector",
+                phone="+91 9163112121",
                 preferred_size="L",
                 role="collector"
             )
@@ -350,23 +350,23 @@ def seed():
                 sleeves='34"',
                 height="6'0\"",
                 fit_preference="Tailored Slim",
-                address_line="742 Evergreen Terrace, Suite 4B",
-                city="New York",
-                state="NY",
-                postal_code="10012",
-                country="United States"
+                address_line="C2/3F, BG Block, ONE Rajarhat",
+                city="Newtown",
+                state="West Bengal",
+                postal_code="700156",
+                country="India"
             )
             db.add(collector_profile)
 
             # Sample Order for Collector
             sample_order = Order(
-                id="SUE-8902",
+                id="SKT-001",
                 user_id=collector.id,
                 total_amount=215000.0,
                 currency="INR",
                 status="In Atelier Tailoring",
                 tracking_number="DHL-EXP-9921048821",
-                shipping_address="742 Evergreen Terrace, Suite 4B, New York, NY 10012"
+                shipping_address="C2/3F, BG Block, ONE Rajarhat, Newtown, West Bengal 700156"
             )
             db.add(sample_order)
             db.flush()
@@ -383,7 +383,7 @@ def seed():
             db.add(order_item)
             db.commit()
             print(f"  + Created Demo Collector: {collector_email} (Pass: CollectorPassword123!)")
-            print("  + Created Sample Order SUE-8902 (DHL-EXP-9921048821)")
+            print("  + Created Sample Order SKT-001 (DHL-EXP-9921048821)")
 
         print("\n✨ Database seeding completed successfully!")
 

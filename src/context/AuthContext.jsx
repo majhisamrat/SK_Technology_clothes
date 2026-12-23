@@ -12,11 +12,11 @@ const AuthContext = createContext(null);
 const DEMO_USER = {
   id: 'SUE-7821',
   name: 'Alexander Vance',
-  firstName: 'Alexander',
-  lastName: 'Vance',
-  email: 'alexander.vance@suedo.atelier',
-  phone: '+1 (555) 382-9014',
-  memberSince: 'October 2024',
+  firstName: 'Demo',
+  lastName: 'Collector',
+  email: 'collector@sktechnologies.com',
+  phone: '+91 9163112121',
+  memberSince: 'December 2026',
   tier: 'Florence Atelier Guild',
   avatarInitials: 'AV',
   shippingAddress: {

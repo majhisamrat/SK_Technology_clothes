@@ -26,23 +26,23 @@ export default function Footer({ onOpen3DModal }) {
         {/* Top Brand Banner & Newsletter Offer */}
         <div className="footer-top-row">
           <div className="footer-brand-lockup">
-            <h2 className="footer-logo">SUEDO</h2>
-            <span className="footer-sub-logo">ATELIER · FIRENZE · 1974</span>
+            <h2 className="footer-logo">SK TECHNOLOGY</h2>
+            <span className="footer-sub-logo">CUSTOM JACKET MARKETPLACE</span>
             <p className="footer-brand-blurb">
-              The international purveyor of bespoke, unlined Tuscan lambskin outerwear. Hand-patterned and hand-buffed in Florence, delivered directly to collectors worldwide with insured express courier.
+              A modern digital platform for custom tailored jackets. Engineered solutions for bespoke outerwear. Quality craftsmanship delivered to collectors worldwide.
             </p>
           </div>
 
           {/* Footer Quick Newsletter Box */}
           <div className="footer-newsletter-wrap">
-            <span className="footer-perk-tag">NEW CLIENT INCENTIVE</span>
-            <h4 className="footer-newsletter-headline">Receive 10% Off Your First Order</h4>
+            <span className="footer-perk-tag">NEWSLETTER SIGNUP</span>
+            <h4 className="footer-newsletter-headline">Stay Updated with New Arrivals</h4>
             <p className="footer-newsletter-desc">
-              Subscribe to the Florence Atelier Registry for seasonal archive allocations, private trunk show invitations, and complimentary custom sleeve hemming.
+              Subscribe to receive updates about new custom jacket collections, exclusive offers, and special promotions from SK Technology.
             </p>
             {subscribed ? (
               <div className="footer-newsletter-success">
-                ✓ Welcome to the Atelier. Your 10% welcome voucher has been dispatched to your email.
+                ✓ Thank you for subscribing! You'll receive updates from SK Technology soon.
               </div>
             ) : (
               <form className="footer-newsletter-form" onSubmit={handleNewsletter}>
@@ -132,15 +132,24 @@ export default function Footer({ onOpen3DModal }) {
             </ul>
           </div>
 
-          {/* Col 4: International Salons */}
+          {/* Col 4: Contact Us */}
           <div className="footer-col">
-            <h4 className="footer-col-title">Flagship Salons</h4>
+            <h4 className="footer-col-title">Contact Us</h4>
             <ul className="footer-links-list">
-              {CONTENT.ateliers.map((at) => (
-                <li key={at.city} className="footer-salon-item">
-                  <strong>{at.city}</strong> — {at.address}
-                </li>
-              ))}
+              <li className="footer-contact-item">
+                <strong>Address:</strong><br />
+                C2/3F, BG Block, ONE Rajarhat<br />
+                Newtown, West Bengal 700156<br />
+                India
+              </li>
+              <li className="footer-contact-item">
+                <strong>Phone:</strong><br />
+                <a href="tel:+919163112121" className="footer-link">+91 9163112121</a>
+              </li>
+              <li className="footer-contact-item">
+                <strong>Email:</strong><br />
+                <a href="mailto:sktechnologiesco@gmail.com" className="footer-link">sktechnologiesco@gmail.com</a>
+              </li>
             </ul>
             <div className="footer-currency-picker">
               <span className="currency-label">Store Currency:</span>
@@ -194,7 +203,7 @@ export default function Footer({ onOpen3DModal }) {
         {/* Bottom Bar: Copyright & Compliance */}
         <div className="footer-bottom-bar">
           <div className="footer-copy">
-            © {new Date().getFullYear()} Suedo Atelier Firenze S.r.l. All rights reserved. 256-Bit SSL Encrypted Checkout. Tailored in Tuscany, Italy.
+            © {new Date().getFullYear()} SK Technology. All rights reserved. 256-Bit SSL Encrypted Checkout. Custom Jackets Platform.
           </div>
 
           <div className="footer-bottom-links">

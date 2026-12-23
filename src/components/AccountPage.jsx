@@ -190,7 +190,7 @@ export default function AccountPage({ onBackToHome, onOpen3DModal }) {
                 <div className="form-group">
                   <div className="label-with-link">
                     <label htmlFor="login-password">Password</label>
-                    <a href="#faq" className="forgot-link" onClick={(e) => { e.preventDefault(); alert('For password reset assistance, please contact support@suedo.com'); }}>
+                    <a href="#faq" className="forgot-link" onClick={(e) => { e.preventDefault(); alert('For password reset assistance, please contact sktechnologiesco@gmail.com or call +91 9163112121'); }}>
                       Forgot?
                     </a>
                   </div>
@@ -706,10 +706,10 @@ export default function AccountPage({ onBackToHome, onOpen3DModal }) {
 
                     <div className="privilege-card">
                       <div className="card-badge">CONCIERGE</div>
-                      <h3 className="card-heading">Private Salon Appointment Booking</h3>
-                      <p className="card-copy">Schedule an in-person private fitting salon in Florence, Paris, Milan, or New York with custom measurement tailoring.</p>
-                      <a href="#faq" className="concierge-link" onClick={(e) => { e.preventDefault(); alert('Please contact concierge@suedo.atelier for salon reservations.'); }}>
-                        Request Private Salon Fitting →
+                      <h3 className="card-heading">Request Information</h3>
+                      <p className="card-copy">Get in touch with SK Technology for custom jacket inquiries, sizing help, or any other questions about our products.</p>
+                      <a href="#faq" className="concierge-link" onClick={(e) => { e.preventDefault(); alert('Contact us at sktechnologiesco@gmail.com or +91 9163112121'); }}>
+                        Get in Touch →
                       </a>
                     </div>
                   </div>

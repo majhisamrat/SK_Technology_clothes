@@ -70,8 +70,24 @@ export default function Navbar({ onOpenMenu, onSelectProduct, onNavigateToCollec
     <>
       <header className={`site-navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="navbar-container">
-          {/* Left: Menu trigger & Quick Links */}
+          {/* Left: SK Technology Logo & Menu trigger & Quick Links */}
           <div className="nav-left">
+            {/* SK Technology Logo */}
+            <a 
+              href="https://www.mysktechnologies.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="nav-company-logo"
+              aria-label="SK Technology"
+              title="Powered by SK Technology"
+            >
+              <img 
+                src="https://skill.mysktechnologies.com/assets/logos/sk-technology.png" 
+                alt="SK Technology Logo" 
+                className="company-logo-img"
+              />
+            </a>
+
             <button
               className="nav-menu-btn"
               onClick={onOpenMenu}
@@ -115,8 +131,8 @@ export default function Navbar({ onOpenMenu, onSelectProduct, onNavigateToCollec
           {/* Center: Brand Marque */}
           <div className="nav-center">
             <a href="#hero" className="nav-brand-logo" onClick={handleLogoClick}>
-              <span className="logo-main">SUEDO</span>
-              <span className="logo-sub">ATELIER</span>
+              <span className="logo-main">SK TECHNOLOGY</span>
+              <span className="logo-sub">CUSTOM JACKETS</span>
             </a>
           </div>
 

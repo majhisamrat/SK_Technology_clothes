@@ -393,39 +393,10 @@ export const CONTENT = {
   ],
   ateliers: [
     {
-      city: 'Florence',
-      country: 'Italy',
-      role: 'Master Tannery & Atelier',
-      address: 'Via de\' Tornabuoni, 14',
-      established: '1974'
-    },
-    {
-      city: 'Milan',
-      country: 'Italy',
-      role: 'Design Studio & Tailoring',
-      address: 'Via Montenapoleone, 8',
-      established: '1982'
-    },
-    {
-      city: 'Paris',
-      country: 'France',
-      role: 'Showroom & Bespoke Fitting',
-      address: 'Rue Saint-Honoré, 224',
-      established: '1998'
-    },
-    {
-      city: 'London',
-      country: 'United Kingdom',
-      role: 'Private Suite',
-      address: 'Savile Row, Mayfair',
-      established: '2014'
-    },
-    {
-      city: 'New York',
-      country: 'United States',
-      role: 'Madison Atelier',
-      address: '742 Madison Avenue',
-      established: '2021'
+      city: 'SK Technology',
+      country: 'India',
+      role: 'Headquarters',
+      address: 'C2/3F, BG Block, ONE Rajarhat, Newtown, West Bengal 700156'
     }
   ],
   craftsmanshipData: {

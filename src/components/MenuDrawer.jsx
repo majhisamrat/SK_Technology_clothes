@@ -99,19 +99,23 @@ export default function MenuDrawer({ isOpen, onClose, onNavigate }) {
             </div>
 
             <div className="menu-sidebar-section">
-              <span className="sidebar-eyebrow">Client Services</span>
+              <span className="sidebar-eyebrow">Contact Us</span>
               <p className="menu-contact-p">
-                Private appointments, bespoke custom fits & trunk shows:
+                Questions about custom jackets?
                 <br />
-                <a href="mailto:concierge@suedo.example" className="menu-email-link">
-                  concierge@suedo.example
+                <a href="mailto:sktechnologiesco@gmail.com" className="menu-email-link">
+                  sktechnologiesco@gmail.com
+                </a>
+                <br />
+                <a href="tel:+919163112121" className="menu-email-link">
+                  +91 9163112121
                 </a>
               </p>
             </div>
 
             <div className="menu-sidebar-badge">
-              <span>✦ Tailored in Florence, Italy</span>
-              <span>100% Traceable European Hides</span>
+              <span>✦ SK Technology India</span>
+              <span>Custom Jacket Platform</span>
             </div>
           </div>
         </div>

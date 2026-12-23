@@ -53,12 +53,12 @@ export default function AtelierStory() {
                     <span className="loc-addr">{atelier.address}</span>
                   </div>
                   <div className="loc-footer-row">
-                    <span className="loc-est">Est. {atelier.established}</span>
+                    <span className="loc-est">SK Technology</span>
                     <a
-                      href={`mailto:concierge@suedo.example?subject=Appointment Booking - ${atelier.city}`}
+                      href={`mailto:sktechnologiesco@gmail.com?subject=Inquiry`}
                       className="loc-book-link"
                     >
-                      Request Salon Appointment →
+                      Get in Touch →
                     </a>
                   </div>
                 </div>
